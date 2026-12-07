@@ -82,7 +82,7 @@ function social_links(): array
 {
     return [
         ['class' => 'instagram', 'label' => 'Instagram', 'url' => 'https://instagram.com/zooporo'],
-        ['class' => 'twitter',   'label' => 'Twitter',   'url' => 'https://twitter.com/zoop0r0'],
+        ['class' => 'twitter',   'label' => 'Twitter',   'url' => 'https://twitter.com/zooporoart'],
         ['class' => 'tumblr',    'label' => 'Tumblr',    'url' => 'https://zooporo.tumblr.com'],
         ['class' => 'youtube',   'label' => 'Youtube',   'url' => 'https://www.youtube.com/channel/UCKclWXSEGhzo5gSZZJrKeGw?view_as=subscriber'],
         ['class' => 'mail',      'label' => 'Mail',      'url' => 'mailto:' . CONTACT_EMAIL],

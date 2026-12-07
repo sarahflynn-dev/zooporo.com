@@ -8,7 +8,7 @@ $menu        = render_menu();
 $title       = SITE_NAME . ' - Home';
 $description = "Zooporo's Portfolio & TOS";
 $logo        = asset('images/zooporo-official-7.png');
-$heroGif     = asset('images/minisayjo-ezgif-com-resize-2.gif');
+$heroGif     = asset('images/minisayjo.gif');
 ?><!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,7 +21,7 @@ $heroGif     = asset('images/minisayjo-ezgif-com-resize-2.gif');
 	<meta property="og:site_name" content="<?= e(SITE_NAME) ?>" />
 	<meta property="og:title" content="<?= e(SITE_NAME) ?>" />
 	<meta property="og:description" content="<?= e($description) ?>" />
-	<meta property="og:image" content="<?= e(SITE_URL) ?>/assets/images/minisayjo-ezgif-com-resize-2.gif" />
+	<meta property="og:image" content="<?= e(SITE_URL) ?>/assets/images/minisayjo.gif" />
 	<meta property="og:image" content="<?= e(SITE_URL) ?>/assets/images/zooporo-official-7.png" />
 	<meta property="og:url" content="<?= e(SITE_URL) ?>/" />
 	<link rel="icon" type="image/png" href="<?= e($logo) ?>" />
@@ -84,7 +84,7 @@ $heroGif     = asset('images/minisayjo-ezgif-com-resize-2.gif');
 									<table class="wsite-multicol-table"><tbody class="wsite-multicol-tbody"><tr class="wsite-multicol-tr">
 										<td class="wsite-multicol-col" style="width:44.526315789474%; padding:0 15px;">
 											<div><div class="wsite-image wsite-image-border-none " style="padding-top:0px;padding-bottom:0px;margin-left:0px;margin-right:0px;text-align:right">
-												<a><img src="<?= e($heroGif) ?>" alt="Picture" style="width:auto;max-width:100%" /></a>
+												<a><img src="<?= e($heroGif) ?>" alt="Picture" width="525" height="531" style="width:247px;max-width:100%;height:auto" /></a>
 												<div style="display:block;font-size:90%"></div>
 											</div></div>
 										</td>
