@@ -1,4 +1,4 @@
-# zooporo.com — landing page
+# zooporo.com — Zooporo landing page
 
 A PHP rebuild of the home page of <https://zooporo.weebly.com>, served from
 zooporo.com. Every other page (Art, Archive, Terms, About, FAQ, Contact, Links,
@@ -32,10 +32,10 @@ Then open <http://localhost:8080>. Requires PHP 8.0+.
 
 ## Deploy: GitHub → DreamHost
 
-1. Create an empty repository on GitHub (no README), then:
+1. The code lives at <https://github.com/sarahflynn-dev/zooporo.com>. To connect a local copy and push:
 
    ```sh
-   git remote add origin git@github.com:<you>/zooporo-home.git
+   git remote add origin https://github.com/sarahflynn-dev/zooporo.com.git
    git push -u origin main
    ```
 
@@ -48,7 +48,7 @@ Then open <http://localhost:8080>. Requires PHP 8.0+.
    ```sh
    cd ~
    mv zooporo.com zooporo.com.bak
-   git clone https://github.com/<you>/zooporo-home.git zooporo.com
+   git clone https://github.com/sarahflynn-dev/zooporo.com.git zooporo.com
    ```
 
 4. To publish later changes: push to GitHub, then on DreamHost
